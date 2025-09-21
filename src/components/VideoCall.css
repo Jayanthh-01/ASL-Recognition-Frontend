@@ -1,0 +1,15 @@
+/* src/components/VideoCall.css */
+.video-call-wrapper {
+  width: 100%;
+  height: 100%;
+  background-color: var(--surface-color);
+  border-radius: 12px;
+  overflow: hidden; /* This is important for the iframe's corners */
+  border: 1px solid var(--border-color);
+}
+
+.mirotalk-iframe {
+  width: 100%;
+  height: 100%;
+  border: none; /* Removes the default border from the iframe */
+}
