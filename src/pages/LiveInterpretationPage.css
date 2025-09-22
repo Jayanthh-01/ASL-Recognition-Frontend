@@ -1,0 +1,143 @@
+
+.live-page-wrapper {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.live-grid-container {
+  display: grid;
+  grid-template-columns: 1fr 400px; /* A flexible main column and a fixed-width sidebar */
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.video-panel {
+  background-color: var(--surface-color);
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+}
+
+.video-panel h1 {
+  margin-top: 0;
+  text-align: center;
+}
+
+.page-subtitle {
+  color: var(--text-muted-color);
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.video-container {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%; /* 16:9 Aspect Ratio */
+  background-color: #000;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 2rem;
+}
+
+.video-container video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* --- NEW PROFESSIONAL BUTTON STYLES --- */
+.live-controls {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.btn svg {
+  width: 20px;
+  height: 20px;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.btn:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.btn-start {
+  grid-column: 1 / -1; /* Make start button span full width */
+  background-color: var(--primary-color);
+  color: white;
+}
+.btn-start:hover { background-color: var(--primary-hover-color); }
+
+.btn-stop {
+  background-color: #dc3545;
+  color: white;
+}
+.btn-stop:hover { background-color: #a71d2a; }
+
+.btn-complete {
+  background-color: #198754;
+  color: white;
+}
+.btn-complete:hover { background-color: #146c43; }
+
+
+/* --- STICKY OUTPUT PANEL (SCROLLING FIX) --- */
+.output-panel {
+  position: sticky;
+  top: 2rem; /* Will stick 2rem from the top of the viewport */
+  background-color: var(--surface-color);
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.output-section h2 {
+  color: var(--text-muted-color);
+  font-size: 1rem;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 0.5rem;
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.signs-output {
+  font-size: 1.2rem;
+  color: #ffc107; /* Amber */
+  min-height: 2rem;
+  line-height: 1.6;
+}
+
+.sentence-output {
+  font-size: 1.5rem;
+  font-weight: 500;
+  min-height: 3rem;
+  line-height: 1.6;
+}
+

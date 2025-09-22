@@ -1,0 +1,91 @@
+.upload-page-container {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.upload-card, .result-card {
+  background-color: var(--surface-color);
+  padding: 2.5rem;
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+  text-align: center;
+}
+
+.upload-card h1 {
+  margin-top: 0;
+}
+
+.upload-area {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.btn-select-file, .btn-upload {
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-select-file {
+  background-color: transparent;
+  border: 1px solid var(--primary-color);
+  color: var(--primary-color);
+}
+.btn-select-file:hover {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.btn-upload {
+  background-color: var(--primary-color);
+  color: white;
+}
+.btn-upload:hover {
+  background-color: var(--primary-hover-color);
+}
+
+.btn-upload:disabled, .btn-select-file:disabled {
+  background-color: #555;
+  border-color: #555;
+  color: #aaa;
+  cursor: not-allowed;
+}
+
+.status-text {
+  color: var(--text-muted-color);
+  min-height: 1.5rem;
+}
+
+.result-card video {
+  width: 100%;
+  max-width: 100%;
+  border-radius: 8px;
+  margin-top: 1rem;
+}
+
+.result-sentence {
+  text-align: left;
+  margin-top: 2rem;
+  background-color: #121212;
+  padding: 1rem;
+  border-radius: 8px;
+}
+.result-sentence h3 {
+    margin: 0 0 0.5rem 0;
+    color: var(--text-muted-color);
+    font-size: 1rem;
+    text-transform: uppercase;
+}
+.result-sentence p {
+    margin: 0;
+    font-size: 1.2rem;
+}
