@@ -1,27 +1,78 @@
-/* src/App.css */
-:root {
-  --background-color: #121212;
-  --surface-color: #1e1e1e;
-  --primary-color: #007bff;
-  --text-color: #e0e0e0;
-  --text-muted-color: #888;
-  --border-color: #333;
-}
+/* App.css - Clean app styles */
 
-body {
+/* Remove default margins and padding */
+* {
   margin: 0;
-  font-family: 'Segoe UI', 'Roboto', sans-serif;
-  background-color: var(--background-color);
-  color: var(--text-color);
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.app-container {
-  display: flex;
-  flex-direction: column;
-  min-height: 100vh;
+.App {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  /* Remove height restrictions to allow natural scrolling */
+  background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 50%, #16213e 100%);
+  background-attachment: fixed; /* Keep gradient fixed during scroll */
 }
 
-main {
-  flex-grow: 1;
-  padding: 2rem;
+.main-content {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  /* Let content determine height naturally */
+}
+
+/* Remove default link styles */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Remove default button styles */
+button {
+  border: none;
+  background: none;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* Remove default list styles */
+ul, ol {
+  list-style: none;
+}
+
+/* Remove default form element styles */
+input, textarea, select {
+  border: none;
+  outline: none;
+  font-family: inherit;
+}
+
+/* Ensure pages can scroll naturally */
+.homepage,
+.live-interpretation-page,
+.video-call-page {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  /* Let content determine height */
+}
+
+/* Custom scrollbar for webkit browsers */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 255, 218, 0.3);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 255, 218, 0.5);
 }

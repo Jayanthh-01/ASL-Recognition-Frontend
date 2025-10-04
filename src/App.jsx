@@ -1,21 +1,20 @@
 import React from 'react';
-import { Routes, Route } from 'react-router-dom';
+import { Routes, Route } from 'react-router-dom';  // No BrowserRouter import
 import Navbar from './components/Navbar';
 import HomePage from './pages/HomePage';
 import LiveInterpretationPage from './pages/LiveInterpretationPage';
-import UploadPage from './pages/UploadPage';
-import VideoCallPage from './pages/VideoCallPage'; // <-- 1. IMPORT THE NEW PAGE
+import VideoCallPage from './pages/VideoCallPage';
+import './App.css';
 
 function App() {
   return (
-    <div className="app-container">
+    <div className="App">
       <Navbar />
-      <main>
+      <main className="main-content">
         <Routes>
           <Route path="/" element={<HomePage />} />
-          <Route path="/live" element={<LiveInterpretationPage />} />
-          <Route path="/upload" element={<UploadPage />} />
-          <Route path="/videocall" element={<VideoCallPage />} /> {/* <-- 2. ADD THE NEW ROUTE */}
+          <Route path="/live-interpretation" element={<LiveInterpretationPage />} />
+          <Route path="/video-call" element={<VideoCallPage />} />
         </Routes>
       </main>
     </div>
@@ -23,4 +22,3 @@ function App() {
 }
 
 export default App;
-
